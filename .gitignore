@@ -1,0 +1,6 @@
+dist/
+.DS_Store
+node_modules/
+
+.editor-build-*/
+src/wedding.config.js.pending

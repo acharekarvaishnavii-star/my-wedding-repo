@@ -1,0 +1,17 @@
+/* Latest requested photo placements: first, middle, and final invitation sections */
+.story-photo{position:relative;margin:28px auto 0;width:100%;overflow:hidden;border:5px solid #fffaf1;outline:1px solid #d8b36b;border-radius:24px;background:#eadcc8;box-shadow:0 12px 30px #5414261c}
+.story-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.story-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 14px 16px;text-align:center;color:#fff5df;font:600 17px 'Hind',sans-serif;background:linear-gradient(transparent,#310916d9)}
+.story-photo figcaption span{font:italic 15px 'Cormorant Garamond',serif}
+.story-photo-opening{height:330px}
+.story-photo-opening img{object-position:center 42%}
+.story-photo-middle{height:330px;margin:0 auto 32px}
+.story-photo-middle img{object-position:center 38%}
+.story-photo-blessings{height:370px;margin:0 auto 30px;max-width:450px}
+.story-photo-blessings img{object-position:center 36%}
+#gallery{display:none}
+.petal-layer{position:fixed;inset:0;z-index:50;pointer-events:none;overflow:hidden}
+.falling-petal{position:absolute;top:-35px;left:var(--left);width:var(--size);height:calc(var(--size)*1.35);border-radius:80% 10% 75% 20%;background:var(--petal-color);opacity:.78;filter:drop-shadow(0 1px 1px #8b4b2020);animation:petal-fall var(--duration) linear var(--delay) infinite;transform:rotate(var(--rotation))}
+@keyframes petal-fall{0%{transform:translate3d(0,-5vh,0) rotate(0deg);opacity:0}8%{opacity:.75}45%{transform:translate3d(var(--sway),48vh,0) rotate(210deg)}90%{opacity:.65}100%{transform:translate3d(calc(var(--sway)*-.65),110vh,0) rotate(540deg);opacity:0}}
+@media(max-width:600px){.story-photo-opening{height:265px}.story-photo-middle{height:265px;margin-bottom:26px}.story-photo-blessings{height:315px}.story-photo figcaption{font-size:15px;padding:34px 10px 12px}.story-photo figcaption span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.falling-petal{animation:none;display:none}}

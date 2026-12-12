@@ -1,0 +1,72 @@
+/* Vertical, invitation-card presentation inspired by the supplied reference screenshots */
+:root{--maroon:#641126;--deep:#390817;--cream:#fff8ec;--gold:#e6b94e;--orange:#d87508}
+html{scroll-behavior:smooth}
+body{background:#fff5e5}
+.cover{min-height:100svh;background:radial-gradient(ellipse at center,#8b1831 0,#5d0e22 72%,#350713 100%);padding:28px 14px;display:grid;place-items:center}
+.cover-frame{width:min(540px,100%);min-height:0;background:var(--cream);border:2px solid var(--gold);outline:0;border-radius:42px;overflow:hidden;padding:38px 28px 32px;box-shadow:0 22px 60px #17030b70;position:relative}
+.cover-frame:before{content:"";position:absolute;top:0;left:0;right:0;height:10px;background:repeating-linear-gradient(45deg,#6a1026 0 8px,#efbd4d 8px 15px,#c75a08 15px 22px)}
+.cover-frame:after{content:"";position:absolute;inset:14px;border:1px solid #edc46b;border-radius:30px;pointer-events:none}
+.ganapati-art{width:172px;height:172px;border-radius:50%;overflow:hidden;border:5px solid #e6a923;box-shadow:0 8px 20px #5b172c2a;margin:0 auto 7px;position:relative;z-index:1}
+.ganapati-art img{width:100%;height:100%;object-fit:cover;object-position:center 47%}
+.ganesh{display:inline-block;position:relative;z-index:1;background:#71152b;color:#ffe7a6;border:1px solid #e5b74e;border-radius:22px;padding:4px 18px;font-size:13px;font-weight:600;margin-top:-4px}
+.cover-shloka{position:relative;z-index:1;font-size:13px;line-height:1.8;color:#76331d;margin:12px auto 18px}
+.cover-kicker{position:relative;z-index:1;border-top:1px solid #e6c783;padding-top:15px;margin:0 auto 8px;color:#b94812;font-weight:700;font-size:14px;letter-spacing:1px}
+.cover-names-marathi{position:relative;z-index:1;font:700 clamp(25px,5vw,34px)/1.45 'Hind',sans-serif;color:#541022;margin:4px auto 6px}
+.cover-names-marathi span{color:#d0780b}
+.cover-english-names{position:relative;z-index:1;font:500 22px 'Cormorant Garamond',serif;color:#641126;margin:4px 0 10px}
+.cover-english-names i{color:#d0780b}
+.gold-rule{margin:15px auto;width:72%;border-color:#e6c783}
+.cover-date{font:600 16px 'Hind',sans-serif;color:#79361c;margin:8px 0}
+.cover-date-en{font-size:13px;color:#79361c;margin:5px 0 16px}
+.open-button{position:relative;z-index:1;width:100%;border-radius:50px;background:linear-gradient(100deg,#8e1e27,#e47b00);border:2px solid #f3c45b;color:#fff8e9;font:600 18px 'Hind',sans-serif;padding:17px 18px;margin:8px auto 0;box-shadow:0 6px 16px #6b1d2426}
+.cover-note{font-size:11px;color:#916f59;margin:12px auto 0;position:relative;z-index:1}
+.top-flower{display:none}
+.site-header{max-width:520px;margin:0 auto;height:auto;min-height:62px;padding:10px 15px;display:flex;flex-wrap:wrap;gap:8px;border-left:1px solid #e7c779;border-right:1px solid #e7c779;background:#641126;color:#fff5df}
+.brand{color:#ffe4a5}
+.site-header nav{order:3;width:100%;justify-content:space-between;gap:8px;padding:7px 2px 2px;border-top:1px solid #a65c4b}
+.site-header nav a{color:#fff0d6;font-size:11px}
+.music-toggle{color:#fff1d8;border-color:#e5b75b}
+main{max-width:520px;margin:0 auto;background:#fffaf1;border-left:1px solid #e7c779;border-right:1px solid #e7c779;box-shadow:0 8px 35px #5b10201a}
+.section{padding:52px 22px}
+.welcome{background:#fffaf1}
+.devotional{font-size:11px;line-height:2;color:#9b4b27}
+.welcome h2,.section h2{font-size:30px}
+.welcome h3{font-size:17px;line-height:1.6}
+.english-copy,.marathi-copy{font-size:14px;line-height:1.9}
+.section-title{gap:12px}
+.section-title h2{font-size:25px}
+.couple-profiles{grid-template-columns:1fr;gap:22px;max-width:400px}
+.profile{grid-template-columns:43% 57%;gap:8px;padding:10px}
+.profile-photo{height:240px}
+.profile-copy h3{font-size:22px}
+.couple-heart{top:50%;width:36px;height:36px}
+.date-section{padding:52px 20px}
+.scratch-card{max-width:390px;height:215px}
+.countdown{gap:7px}
+.countdown div{min-width:0;flex:1;padding:10px 4px}
+.countdown strong{font-size:29px}
+.countdown span{font-size:9px}
+.event-grid{grid-template-columns:1fr;max-width:390px;margin:0 auto}
+.event-card,.event-card.featured{transform:none;padding:24px 18px}
+.photo-story{grid-template-columns:1fr;max-width:430px;gap:12px}
+.photo-main{height:330px}
+.photo-stack{grid-template-columns:1fr 1fr;grid-template-rows:170px;min-height:0;gap:12px}
+.photo-stack figure{height:170px}
+.venue-card{padding:30px 18px}
+footer{max-width:520px;margin:0 auto;border-left:1px solid #e7c779;border-right:1px solid #e7c779;background:#f2e2cb}
+@media(min-width:700px){
+  .site-header,main,footer{width:min(520px,100%)}
+  .cover-frame{padding-top:44px;padding-bottom:36px}
+}
+@media(max-width:430px){
+  .cover-frame{border-radius:30px;padding:34px 18px 25px}
+  .ganapati-art{width:145px;height:145px}
+  .cover-names-marathi{font-size:25px}
+  .cover-english-names{font-size:20px}
+  .open-button{font-size:16px;padding:15px 12px}
+  .section{padding:44px 16px}
+  .profile-photo{height:205px}
+  .family-detail{font-size:11px}
+}
+
+

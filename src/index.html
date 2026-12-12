@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="{{site.language}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="{{site.themeColor}}">
+<title>{{copy.pageTitle}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="{{site.fontStylesheet}}" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+<div class="top-flower flower-left">{{copy.head_top_flower}}</div><div class="top-flower flower-right">{{copy.head_top_flower_2}}</div>
+
+<section class="cover" id="cover">
+  <div class="cover-frame">
+    <div class="ganapati-art"><img src="{{media.ganapati.url}}" alt="{{media.ganapati.alt}}"></div>
+    <div class="ganesh">{{copy.cover_ganesh}}</div>
+    <p class="cover-shloka">{{copy.openingPrayerLine1}}<br>{{copy.openingPrayerLine2}}</p>
+    <p class="cover-kicker">{{copy.invitationHeading}}</p>
+    <h6 class="cover-names-marathi">{{copy.cover_cover_names_marathi}}<span>{{copy.cover_span}}</span>{{copy.cover_text}}</h6>
+    <p class="cover-english-names">{{copy.cover_cover_english_names}}<i>{{copy.cover_i}}</i>{{copy.cover_text_2}}</p>
+    <div class="gold-rule"><span>{{copy.cover_span_2}}</span></div>
+    <p class="cover-date">{{copy.cover_cover_date}}</p>
+    <p class="cover-date-en">{{copy.cover_cover_date_en}}</p>
+    <button class="open-button" id="openInvite">{{copy.cover_open_button}}</button>
+    <p class="cover-note">{{copy.cover_cover_note}}</p>
+  </div>
+</section>
+
+<header class="site-header">
+  <a href="{{links.home}}" class="brand">{{copy.site_header_brand}}<span>{{copy.site_header_span}}</span>{{copy.site_header_text}}</a>
+  <nav><a href="{{links.couple}}">{{copy.navCouple}}</a><a href="{{links.date}}">{{copy.navDate}}</a><a href="{{links.events}}">{{copy.navEvents}}</a><a href="{{links.photos}}">{{copy.navPhotos}}</a><a href="{{links.venue}}">{{copy.navVenue}}</a></nav>
+  <button class="music-toggle" id="musicToggle" aria-label="{{interaction.musicLabel}}">{{copy.site_header_music_toggle}}<span>{{copy.site_header_span_2}}</span></button>
+</header>
+
+<main id="home">
+<section class="welcome section reveal">
+  <p class="devotional">{{copy.welcome_devotional}}</p>
+  <h2>{{copy.welcomeHeading}}</h2>
+  <h3>{{copy.welcomeSubheading}}</h3>
+  <p class="marathi-copy">{{copy.welcomeMessage}}</p>
+  <div class="divider-ornament">{{copy.welcome_divider_ornament}}</div>
+  <figure class="story-photo story-photo-opening">
+    <img src="{{media.opening.url}}" alt="{{media.opening.alt}}">
+    <figcaption>{{copy.welcome_figcaption}}<br></figcaption>
+  </figure>
+</section>
+
+<section class="couple-section section reveal" id="couple">
+  <div class="section-title"><span>{{copy.couple_section_span}}</span><div><h1>{{copy.couple_section_h1}}</h1></div><span>{{copy.couple_section_span_2}}</span></div>
+  <div class="couple-profiles">
+    <article class="profile groom">
+      <div class="profile-photo"><img src="{{media.groom.url}}" alt="{{media.groom.alt}}"></div>
+      <div class="profile-copy">
+        <h3 class="role">{{copy.couple_section_role}}</h3>
+        <h3>{{copy.couple_section_h3}}</h3><p class="latin-name">{{copy.couple_section_latin_name}}</p>
+        <p class="family-detail">{{copy.groomFamily}}</p>
+        <p class="family-detail">{{copy.groomAddress}}</p>
+      </div>
+    </article>
+    <div class="couple-heart">{{copy.couple_section_couple_heart}}</div>
+    <article class="profile bride">
+      <div class="profile-photo"><img src="{{media.bride.url}}" alt="{{media.bride.alt}}"></div>
+      <div class="profile-copy">
+        <h3 class="role">{{copy.couple_section_role_2}}</h3>
+        <h3>{{copy.couple_section_h3_2}}</h3><p class="latin-name">{{copy.couple_section_latin_name_2}}</p>
+        <p class="family-detail">{{copy.brideFamily}}</p>
+        <p class="family-detail">{{copy.brideAddress}}</p>
+      </div>
+    </article>
+  </div>
+  <p class="blessing-line">{{copy.couple_section_blessing_line}}</p>
+</section>
+
+<section class="date-section section reveal" id="date">
+  <p class="eyebrow">{{copy.date_section_eyebrow}}</p>
+  <h2>{{copy.date_section_h2}}<em>{{copy.date_section_em}}</em></h2>
+  <p class="section-intro">{{copy.date_section_section_intro}}</p>
+  <div class="scratch-card">
+    <div class="scratch-reveal">
+      <span class="scratch-label">{{copy.date_section_scratch_label}}</span>
+      <strong>{{copy.date_section_strong}}</strong><span class="month">{{copy.date_section_month}}</span>
+      <b>{{copy.date_section_b}}</b><span class="muhurta">{{copy.date_section_muhurta}}</span>
+      <small>{{copy.date_section_small}}</small>
+    </div>
+    <canvas id="scratchCanvas" aria-label="{{interaction.scratchLabel}}"></canvas>
+  </div>
+  <button class="text-button" id="revealDate">{{copy.date_section_text_button}}</button>
+  <div class="countdown-wrap">
+    <p class="eyebrow">{{copy.date_section_eyebrow_2}}</p>
+    <div class="countdown" id="countdown">
+      <div><strong id="days">{{copy.date_section_days}}</strong><span>{{copy.date_section_span}}</span></div><div><strong id="hours">{{copy.date_section_hours}}</strong><span>{{copy.date_section_span_2}}</span></div>
+      <div><strong id="minutes">{{copy.date_section_minutes}}</strong><span>{{copy.date_section_span_3}}</span></div><div><strong id="seconds">{{copy.date_section_seconds}}</strong><span>{{copy.date_section_span_4}}</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="events-section section reveal" id="events">
+  <figure class="story-photo story-photo-middle">
+    <img src="{{media.celebration.url}}" alt="{{media.celebration.alt}}">
+    <figcaption>{{copy.events_section_figcaption}}<span>{{copy.events_section_span}}</span></figcaption>
+  </figure>
+  <div class="section-title"><span>{{copy.events_section_span_2}}</span><div><p class="eyebrow">{{copy.events_section_eyebrow}}</p><h2>{{copy.events_section_h2}}<em>{{copy.events_section_em}}</em></h2></div><span>{{copy.events_section_span_3}}</span></div>
+  <div class="event-grid">
+    <article class="event-card"><div class="event-icon">{{copy.events_section_event_icon}}</div><h3>{{copy.haldiTitle}}</h3><p class="event-date">{{copy.events_section_event_date}}</p><strong>{{copy.haldiTime}}</strong><p>{{copy.haldiVenue}}</p></article>
+    <article class="event-card featured"><div class="event-icon">{{copy.events_section_event_icon_2}}</div><p class="event-overline">{{copy.events_section_event_overline}}</p><h3>{{copy.ceremonyTitle}}</h3><p class="event-date">{{copy.events_section_event_date_2}}</p><strong>{{copy.ceremonyTime}}</strong><p>{{copy.ceremonyVenue}}</p></article>
+    <article class="event-card"><div class="event-icon">{{copy.events_section_event_icon_3}}</div><p class="event-overline">{{copy.events_section_event_overline_2}}</p><h3>{{copy.lunchTitle}}</h3><p class="event-date">{{copy.events_section_event_date_3}}</p><strong>{{copy.lunchTimeMarathi}}</strong><p>{{copy.lunchTimeEnglish}}</p></article>
+  </div>
+</section>
+
+
+
+<section class="venue-section section reveal" id="venue">
+  <div class="section-title"><span>{{copy.venue_section_span}}</span><div><p class="eyebrow">{{copy.venue_section_eyebrow}}</p><h2>{{copy.venue_section_h2}}<em>{{copy.venue_section_em}}</em></h2></div><span>{{copy.venue_section_span_2}}</span></div>
+  <div class="venue-card">
+    <div class="venue-symbol">{{copy.venue_section_venue_symbol}}</div><p class="eyebrow">{{copy.venue_section_eyebrow_2}}</p>
+    <h3>{{copy.venue_section_h3}}</h3><h4>{{copy.venue_section_h4}}</h4>
+    <p>{{copy.venueAddressMarathiLine1}}<br>{{copy.venueAddressMarathiLine2}}</p>
+    <p class="venue-en">{{copy.venueAddressEnglishLine1}}<br>{{copy.venueAddressEnglishLine2}}</p>
+    <a class="map-button" href="{{venue.mapsUrl}}" target="_blank" rel="noopener">{{copy.venue_section_map_button}}</a>
+  </div>
+</section>
+
+<section class="family-section section reveal">
+  <figure class="story-photo story-photo-blessings">
+    <img src="{{media.blessings.url}}" alt="{{media.blessings.alt}}">
+    <figcaption>{{copy.family_section_figcaption}}</figcaption>
+  </figure>
+  <h3>{{copy.closingBlessing}}</h3>
+  <button class="share-button" id="shareWhatsApp">{{copy.family_section_share_button}}</button>
+</section>
+</main>
+
+<footer>
+  <div class="footer-ganesh">{{copy.footer_footer_ganesh}}</div><p>{{copy.footer_p}}</p><h2>{{copy.footer_h2}}<i>{{copy.footer_i}}</i>{{copy.footer_text}}</h2>
+  <p>{{copy.footer_p_2}}</p>
+  <small>{{copy.footerCredit}}</small>
+</footer>
+
+<audio id="bgMusic" src="{{media.music.url}}" loop preload="none"></audio>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

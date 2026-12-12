@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/rohit-diya/rohit-diya-wedding-invitation",
+  "site": "https://rohit-diya.github.io/rohit-diya-wedding-invitation/",
+  "retrieved": "2026-12-03",
+  "commit": "6a8c6b07c7693388166a7601d296768fbdef6f41",
+  "files": {
+    "README.txt": "4ca85c2d3d1f3ba54552b2d3b06ab6186c725531a0db4dee3f53b819c3e2f387",
+    "images/couple-blessings.JPG": "00bda1ce2a80cd589f8c76eb82d3977361193437669860035a96f81bb4b67d3e",
+    "images/couple-celebration.jpg": "422fe0db8ae5b3374f9ae2bf5346529373d7f0c07d5ca101cb82785c8c14137a",
+    "images/couple-formal.jpg": "d1f3738b815330e307fad26540dd28b116db609803477244c2a9c6a5f7075b9c",
+    "images/couple-marigold.jpg": "e6c22601622df4d2e40ea656b19499a4a0b1b237c7e5b5b76269610ed3070280",
+    "images/couple-opening.jpg": "a9eead60a9dbcc2f5da77dc6fd2be3254507114706984d44ed87a41e980c27de",
+    "images/couple-outdoor.jpg": "fbdbed707f18851c69eb8f7e32c3c350bd3576b5572c870a022b03baf7e2b3fe",
+    "images/diya-portrait.JPG": "6ca2922533515cfb663d1f524c6ad850bde2825924886f4b05cd14dafb508d79",
+    "images/ganapati.jpg": "0a0060515d7a9338a7fb5fb8e98e96e0954dae6a3066db7036a8186f6f2b08fb",
+    "images/rohit-portrait.JPG": "d543d42d6149be6daa68f6d7dcc763a5d8c95fc88ee0438bd6f03ad686d7a208",
+    "index.html": "f8ba3b53f1bf39ab481de81ecd9ce92adaa287ed40d076a0fc2cf3b00ba3b9b5",
+    "music.mp3": "84842dba5c4e3cd55606d2235160e9760cbf739cccc49bc86e965fe54fd7c831",
+    "script.js": "4902a4b6767046568ffea7d2692498130df89914d57aa2fc9d5886530e2818de",
+    "style.css": "59dc51215159f35cbb0cad968a5b6958d3711cfb093693760293b542a92bf99e"
+  }
+}
