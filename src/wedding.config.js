@@ -152,7 +152,7 @@ export default {
     "haldiTitle": "हळदी समारंभ",
     "events_section_event_date": "मंगळवार, २६ जानेवारी",
     "haldiTime": "सायंकाळी ६ वाजल्यापासून पुढे",
-    "haldiVenue": "मुरुडे, आजरा",
+    "haldiVenue": "वधूच्या घरी, इन्सुली",
     "events_section_event_icon_2": "🎺",
     "events_section_event_overline": "THE WEDDING CEREMONY",
     "ceremonyTitle": "शुभविवाह सोहळा",
