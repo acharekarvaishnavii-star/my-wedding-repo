@@ -52,7 +52,7 @@ export default {
       "alt": "{{couple.groom.name}} and {{couple.bride.name}} seated together on their wedding stage"
     },
     "groom": {
-      "path": "assets/uploads/3b09cc26-73d7-48ed-bf81-4ffc8a3e2897.jpg",
+      "path": "assets/uploads/73c4485a-bf19-47a0-9198-5a23428fa9f0.jpg",
       "alt": "{{couple.groom.name}} in his traditional wedding outfit"
     },
     "bride": {
@@ -64,7 +64,7 @@ export default {
       "alt": "{{couple.groom.name}} and {{couple.bride.name}} standing together in traditional outfits"
     },
     "blessings": {
-      "path": "assets/uploads/dc2bdcfc-dd13-47c3-8d22-4df7e6bf94e6.jpg",
+      "path": "assets/uploads/668584bb-17d0-460f-b648-00317a4c14fb.jpg",
       "alt": "An affectionate close-up portrait of {{couple.groom.name}} and {{couple.bride.name}}"
     },
     "music": {
